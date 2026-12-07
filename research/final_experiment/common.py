@@ -8,7 +8,7 @@ from urllib.parse import urlsplit, urlunsplit
 import pandas as pd
 import tldextract
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 OUT = ROOT / 'data' / 'final_experiment'
 RESULTS = ROOT / 'results' / 'final_experiment'
 PIPE = ROOT / 'phishing_pipeline'

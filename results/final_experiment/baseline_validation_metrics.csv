@@ -1,0 +1,5 @@
+subset,features,model,n,phish_n,accuracy,precision,recall,f1,roc_auc,pr_auc,source_predictions
+comp_validation,url_only,logistic_regression,2525,854,0.904950495049505,0.8895939086294417,0.8208430913348946,0.853836784409257,0.9541867958296719,0.9344393926021929,results/predictions/compphish_validation_url-only_logistic_regression.csv
+comp_validation,url_only,random_forest,2525,854,0.9310891089108911,0.8953488372093024,0.9016393442622951,0.8984830805134189,0.9720507710397932,0.9555343452946494,results/predictions/compphish_validation_url-only_random_forest.csv
+comp_validation,url_html,logistic_regression,2525,854,0.9398019801980197,0.9100467289719626,0.9121779859484778,0.9111111111111111,0.9778996155662725,0.9665147154153287,results/predictions/compphish_validation_url_+_html_logistic_regression.csv
+comp_validation,url_html,random_forest,2525,854,0.9643564356435643,0.9494117647058824,0.9449648711943794,0.9471830985915493,0.9897525216638148,0.9777302413344258,results/predictions/compphish_validation_url_+_html_random_forest.csv

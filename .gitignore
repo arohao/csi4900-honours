@@ -19,3 +19,7 @@ data/*.xlsx
 data/*.html
 
 *.log
+
+# Research predictions contain raw URLs; fitted model binaries stay local.
+results/final_experiment/mlp_comparison*/final_predictions.csv
+results/final_experiment/mlp_comparison*/frozen_models/*.joblib
